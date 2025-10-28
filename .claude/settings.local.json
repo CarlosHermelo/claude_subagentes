@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cp:*)",
+      "Bash(npm test:*)",
+      "Bash(pip install:*)",
+      "Bash(npm install)",
+      "Bash(python -m pytest:*)",
+      "Bash(rd /s /q node_modules)",
+      "Bash(npm cache clean:*)",
+      "Bash(npm install:*)",
+      "Bash(python:*)",
+      "Bash(cat:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
